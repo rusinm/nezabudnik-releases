@@ -27,4 +27,4 @@ Releases:
 * v2.26.1 - fix todos
 * v2.27.0 - archive year folders
 * v2.27.1 - fix reset password
-
+* v2.28.0 - default templates
