@@ -29,4 +29,5 @@ Releases:
 * v2.27.1 - fix reset password
 * v2.28.0 - default templates
 * v2.28.1 - fix default templates sync
+* v2.28.2 - code signing
 
