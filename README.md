@@ -30,4 +30,4 @@ Releases:
 * v2.28.0 - default templates
 * v2.28.1 - fix default templates sync
 * v2.28.2 - code signing
-
+* v2.29.0 - referral, individual folder create fix
